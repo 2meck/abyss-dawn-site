@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abyss & Dawn — Anonymous Creative Lab</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { background-color: #000000; color: #f5f5f0; }
+  </style>
+</head>
+<body class="min-h-screen bg-black text-gray-100 flex flex-col items-center">
+  <header class="w-full max-w-4xl px-6 py-8">
+    <nav class="flex items-center justify-between">
+      <div class="flex items-center gap-4">
+        <!-- Logo -->
+        <svg viewBox="0 0 100 100" aria-hidden="true" class="w-12 h-12">
+          <circle cx="50" cy="50" r="36" fill="none" stroke="#F2F2F2" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M68 60 C62 74, 54 78, 44 80" fill="none" stroke="#F2F2F2" stroke-width="8" stroke-linecap="round" />
+        </svg>
+        <div class="flex flex-col leading-none">
+          <span class="text-sm tracking-[0.3em] text-gray-300 uppercase">Abyss & Dawn</span>
+          <span class="text-xs text-gray-500">Anonymous Creative Lab</span>
+        </div>
+      </div>
+      <div class="text-sm text-gray-400 flex gap-6">
+        <a href="#about" class="hover:text-white">About</a>
+        <a href="#visual" class="hover:text-white">Visuals</a>
+        <a href="#manifesto" class="hover:text-white">Manifesto</a>
+        <a href="#contact" class="hover:text-white">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-grow w-full max-w-4xl px-6 pb-20">
+    <!-- HERO -->
+    <section class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center py-12">
+      <div>
+        <h1 class="text-4xl md:text-5xl font-semibold text-white leading-tight">Abyss &amp; Dawn</h1>
+        <p class="mt-6 text-gray-300 max-w-xl">
+          We stand at the crossing where the void meets first light. An anonymous studio crafting symbols,
+          visual systems and untold shapes — for those who want to go below in order to rise.
+        </p>
+
+        <div class="mt-8 flex gap-4">
+          <a href="#manifesto" class="px-5 py-3 border border-gray-700 text-sm text-gray-200 hover:bg-white/5">
+            Read Manifesto
+          </a>
+          <a href="#visual" class="px-5 py-3 bg-gray-100/5 text-sm text-gray-200 border border-gray-700 hover:bg-white/10">
+            View Visuals
+          </a>
+        </div>
+
+        <div class="mt-8 text-xs text-gray-500">
+          <div>— Anonymous • Underground • Symbolic</div>
+        </div>
+      </div>
+
+      <div class="flex justify-center md:justify-end">
+        <div class="w-64 h-64 bg-black/20 rounded-xl flex items-center justify-center">
+          <svg viewBox="0 0 240 240" class="w-48 h-48">
+            <defs>
+              <filter id="grain">
+                <feTurbulence baseFrequency="0.8" numOctaves="2" stitchTiles="stitch" result="t" />
+                <feBlend in="SourceGraphic" in2="t" mode="multiply" />
+              </filter>
+            </defs>
+            <g fill="none" stroke="#F2F2F2" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M40 120 C40 60, 80 40, 120 40 C160 40, 200 60, 200 120 C200 170, 160 200, 120 200 C100 200, 52 180, 44 160"
+                stroke="#F2F2F2" stroke-width="12" filter="url(#grain)"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="py-12">
+      <h2 class="text-2xl text-white">About the Studio</h2>
+      <p class="mt-4 text-gray-300 max-w-3xl">
+        Breakline / Abyss &amp; Dawn is not a person. It is a place between. We are anonymous by design — our work exists
+        to reveal what names and faces obscure. We explore form, imperfection, and the energy of fracture. Each artifact
+        is intended to be a quiet strike: minimal on the surface, dense underneath.
+      </p>
+    </section>
+
+    <!-- VISUALS -->
+    <section id="visual" class="py-12">
+      <h2 class="text-2xl text-white">Visual System</h2>
+      <p class="mt-4 text-gray-300 max-w-3xl">
+        A reduced palette, organic imperfections, and emblematic marks compose the visual language.
+      </p>
+
+      <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Card 1 -->
+        <div class="bg-black/50 border border-gray-800 rounded-lg p-4">
+          <div class="text-sm text-gray-300 font-medium">Primary Mark</div>
+          <div class="text-xs text-gray-500 mb-3">Open Loop / Breakline</div>
+          <svg viewBox="0 0 200 200" class="w-full h-36">
+            <path d="M20 100 C20 55, 60 30, 100 30 C140 30, 180 55, 180 100 C180 145, 140 170, 100 170 C80 170, 34 150, 28 135"
+              fill="none" stroke="#F2F2F2" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="bg-black/50 border border-gray-800 rounded-lg p-4">
+          <div class="text-sm text-gray-300 font-medium">Breakline</div>
+          <div class="text-xs text-gray-500 mb-3">The Crack / Escape</div>
+          <svg viewBox="0 0 200 200" class="w-full h-36">
+            <path d="M30 120 C70 110, 120 110, 170 120" fill="none" stroke="#F2F2F2" stroke-width="10" stroke-linecap="round" />
+            <path d="M130 120 C145 100, 150 90, 160 78" fill="none" stroke="#F2F2F2" stroke-width="10" stroke-linecap="round" />
+          </svg>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="bg-black/50 border border-gray-800 rounded-lg p-4">
+          <div class="text-sm text-gray-300 font-medium">Motif</div>
+          <div class="text-xs text-gray-500 mb-3">Silent Circle</div>
+          <div class="w-full h-36 flex items-center justify-center">
+            <svg viewBox="0 0 200 200" class="w-32 h-32">
+              <circle cx="100" cy="100" r="70" stroke="#F2F2F2" stroke-width="10" fill="none" stroke-linecap="round"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MANIFESTO -->
+    <section id="manifesto" class="py-12">
+      <h2 class="text-2xl text-white">Manifesto</h2>
+      <blockquote class="mt-4 text-gray-300 italic border-l-2 border-gray-700 pl-4 max-w-3xl">
+        "We do not belong to the light. We do not pledge to the dark. We stand where both are silent.
+        We carve the unseen into marks that last beyond applause."
+      </blockquote>
+    </section>
+
+    <!-- POSTER -->
+    <section class="py-12">
+      <h2 class="text-2xl text-white">Poster Concept</h2>
+      <p class="mt-4 text-gray-300 max-w-3xl">
+        Poster: heavyweight black paper, single central mark (open loop), subtle grain, headline type set small and
+        distant. Negative space is part of the message.
+      </p>
+
+      <div class="mt-8 flex justify-center">
+        <div class="w-[560px] h-[800px] bg-black border border-gray-800 rounded-lg p-8 flex flex-col items-center justify-between">
+          <div class="w-full flex justify-center mt-6">
+            <svg viewBox="0 0 300 300" class="w-64 h-64">
+              <path d="M20 150 C20 85, 85 50, 150 50 C215 50, 280 85, 280 150 C280 215, 215 260, 150 260 C120 260, 48 235, 36 200"
+                fill="none" stroke="#F2F2F2" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+
+          <div class="w-full text-center mb-10">
+            <div class="text-xs text-gray-400 tracking-widest">BREAKLINE PRINT</div>
+            <div class="mt-4 text-white text-lg">The Loop That Escapes</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VISUAL RULES -->
+    <section class="py-12">
+      <h2 class="text-2xl text-white">Visual Rules (Summary)</h2>
+      <ul class="mt-4 text-gray-300 list-disc list-inside max-w-3xl space-y-2">
+        <li>Palette: Abyss Black / Bone White / Ash Grey</li>
+        <li>Textures: subtle grain, paper matte</li>
+        <li>Typography: neutral grotesk, condensed tracking</li>
+        <li>Composition: hold space. let the mark breathe.</li>
+        <li>Logo: organic stroke, imperfect, with a breakline.</li>
+      </ul>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="py-12">
+      <h2 class="text-2xl text-white">Contact</h2>
+      <p class="mt-4 text-gray-300 max-w-3xl">
+        We remain anonymous by intention. For commissions, collaboration or archive access, reach out through encrypted
+        email or platform DM.
+      </p>
+      <div class="mt-6 text-sm text-gray-500">
+        Example contact: <span class="font-mono">contact[at]abyss-dawn[dot]studio</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="w-full max-w-4xl px-6 py-8 text-xs text-gray-600">
+    <div class="flex justify-between">
+      <div>© Abyss &amp; Dawn — Anonymous</div>
+      <div>Manifesto • Visual System • Breakline</div>
+    </div>
+  </footer>
+</body>
+</html>
